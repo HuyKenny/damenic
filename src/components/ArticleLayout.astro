@@ -1,0 +1,71 @@
+---
+// Layout of an editorial article (/clanky/<slug>/): hero photo with credit, lead, body (slot), visible FAQ mirrored in FAQPage data.
+import Base from '@/layouts/Base.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import Photo from '@/components/Photo.astro';
+import { getImage } from 'astro:assets';
+import { assetMap, photo } from '@/lib/content';
+import { articleBySlug, articlePath } from '@/lib/articles';
+import { SITE } from '@/lib/site';
+
+interface Props {
+  slug: string;
+  faq?: { q: string; a: string }[];
+}
+const { slug, faq = [] } = Astro.props;
+const a = articleBySlug(slug);
+const url = `${SITE.url}${articlePath(a)}`;
+const p = await photo(a.asset);
+const credit = (await assetMap()).get(a.asset)?.data;
+const ogImage = p.meta
+  ? new URL((await getImage({ src: p.meta, width: Math.min(1200, p.meta.width), height: Math.round((Math.min(1200, p.meta.width) * 630) / 1200), fit: 'cover', format: 'jpg', quality: 78 })).src, SITE.url).href
+  : undefined;
+const jsonld: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: a.h1,
+    description: a.description,
+    ...(ogImage ? { image: [ogImage] } : {}),
+    datePublished: a.date,
+    dateModified: a.date,
+    inLanguage: 'cs',
+    mainEntityOfPage: url,
+    author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  },
+];
+if (faq.length)
+  jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+const date = new Date(`${a.date}T12:00:00Z`).toLocaleDateString('cs-CZ', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+
+<Base title={a.title} description={a.description} ogType="article" ogImage={ogImage} jsonld={jsonld}>
+  <Breadcrumbs items={[{ label: 'Články', href: '/clanky/' }, { label: a.h1 }]} />
+  <article class="wrap prose" style="max-width:760px">
+    <div class="pagehead">
+      <h1>{a.h1}</h1>
+      <p class="muted" style="margin:6px 0 12px">Redakce {SITE.name} · {date}</p>
+      <p style="font-size:1.125rem">{a.lead}</p>
+    </div>
+    <figure style="margin:0 0 24px">
+      <Photo asset={a.asset} widths={[400, 760, 1200]} sizes="(max-width: 800px) 100vw, 760px" ratio={16 / 9} priority />
+      {credit && <figcaption class="muted" style="font-size:.875rem;margin-top:6px">Foto: {credit.author} / {credit.source === 'pexels' ? 'Pexels' : credit.source}</figcaption>}
+    </figure>
+    <slot />
+    {
+      faq.length > 0 && (
+        <section aria-labelledby="h-faq">
+          <h2 id="h-faq">Časté otázky</h2>
+          {faq.map((f) => (
+            <details style="margin:8px 0">
+              <summary style="font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center">{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </section>
+      )
+    }
+    <p style="margin-top:32px"><a href="/clanky/">Všechny články</a> · <a href="/recepty/">Všechny recepty</a></p>
+  </article>
+</Base>

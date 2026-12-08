@@ -1,0 +1,114 @@
+---
+import ArticleLayout from '@/components/ArticleLayout.astro';
+
+const faq = [
+  {
+    q: 'Od kolika let může dítě péct cukroví?',
+    a: 'Míchat, vykrajovat a zdobit zvládnou s dospělým už předškoláci. Nepečené kuličky udělají i menší děti, protože nepotřebují troubu. K troubě a horkým plechům ale patří dospělý v každém věku.',
+  },
+  {
+    q: 'Smí děti ochutnávat syrové těsto?',
+    a: 'Raději ne. Americký úřad CDC upozorňuje, že syrové těsto může obsahovat bakterie ze syrové mouky i syrových vajec. Ochutnávat se dá až upečené cukroví.',
+  },
+  {
+    q: 'Které cukroví je s dětmi nejjednodušší?',
+    a: 'Nepečené kuličky z piškotů a kakaa, kokosky z bílků a medové perníčky. Mají jednoduché těsto, snesou nepřesnost a výsledek je vidět rychle.',
+  },
+  {
+    q: 'Jak dlouho schne poleva na perníčcích?',
+    a: 'Cukrová poleva potřebuje na rovné ploše aspoň 4 hodiny, ideálně přes noc. Pak se perníčky dají skládat do krabice, aniž by se slepily.',
+  },
+];
+---
+
+<ArticleLayout slug="peceni-cukrovi-s-detmi" faq={faq}>
+  <p>
+    Péct cukroví s dětmi neznamená upéct deset druhů. Znamená to upéct jeden nebo dva, u kterých dítě vidí, že jeho práce něco dokázala. Zbytek je
+    plánování: co připravit předem, co dát dětem do ruky a kdy jim ho zase vzít. Tady je postup, který funguje i v malé kuchyni.
+  </p>
+
+  <h2>Jaké cukroví vybrat podle věku</h2>
+  <p>
+    Nejde o přesné hranice, každé dítě je jiné. Spíš o to, co děti zvládnou samy a u čeho potřebují pomoc. Časy jsou z našich receptů a zahrnují i čekání,
+    třeba odpočinek těsta v lednici nebo tuhnutí.
+  </p>
+  <div style="overflow-x:auto">
+    <table>
+      <thead>
+        <tr><th>Věk</th><th>Co děti zvládnou</th><th>Vhodné cukroví</th><th>Celkem</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>3–5 let</td><td>sypat, míchat, válet kuličky, obalovat</td><td><a href="/recepty/nepecene-cukrovi/">nepečené kuličky z piškotů</a></td><td>2 h 35 min (2 h tuhnou v lednici)</td></tr>
+        <tr><td>5–8 let</td><td>vykrajovat, klást na plech, zdobit</td><td><a href="/recepty/pernicky/">medové perníčky</a></td><td>2 h 24 min</td></tr>
+        <tr><td>6–9 let</td><td>dávkovat lžičkou, hlídat tvar</td><td><a href="/recepty/kokosky/">kokosky z bílků</a></td><td>1 h 40 min</td></tr>
+        <tr><td>8+ let</td><td>vyválet tenké těsto, slepovat</td><td><a href="/recepty/linecke-cukrovi/">linecké s džemem</a></td><td>2 h 45 min</td></tr>
+        <tr><td>10+ let</td><td>tvarovat rohlíčky, obalovat teplé</td><td><a href="/recepty/vanilkove-rohlicky/">vanilkové rohlíčky</a></td><td>2 h 24 min</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Nepečené kuličky: bez trouby</h3>
+  <p>
+    Nejlepší začátek pro nejmenší. Piškoty se rozdrtí v sáčku válečkem, a to je pro tříleté dítě ta nejlepší práce na světě. Pak se smíchají s kakaem,
+    cukrem, máslem a mlékem a z hmoty se válí kuličky obalené v kokosu. <a href="/recepty/nepecene-cukrovi/">Nepečené cukroví</a> se nikde nepeče,
+    takže u něj není horko ani spěch. Jen dvě hodiny čekání, než ztuhne v lednici.
+  </p>
+
+  <h3>Perníčky: vykrajování a zdobení</h3>
+  <p>
+    <a href="/recepty/pernicky/">Medové perníčky</a> jsou podle našeho receptu snadné a jsou hned měkké, takže je nemusíš schovávat na týdny. Těsto
+    musí hodinu odpočívat v lednici, proto ho udělej dopoledne bez dětí a odpoledne už jen vykrajujte. Zdobení je samostatná akce na další den:
+    <a href="/recepty/cukrova-poleva-na-pernicky/">cukrová poleva</a> se dá do sáčku s ustřiženým rohem a potřebuje aspoň 4 hodiny, než zaschne.
+  </p>
+
+  <h3>Kokosky a linecké pro starší</h3>
+  <p>
+    <a href="/recepty/kokosky/">Kokosky</a> stojí na sněhu z bílků, který nesmí spadnout. To je dobrý úkol pro školáka, který chce mít něco „svého“.
+    Kokosky navíc nemají v sobě mouku, jen bílky, cukr, kokos a citron, takže se hodí i tam, kde se peče pro někoho, kdo nejí lepek.
+    Pro jistotu ale zkontroluj složení strouhaného kokosu na obalu.
+  </p>
+  <p>
+    Linecké je těžší, protože máslové těsto se v teplých dětských rukou rychle lepí. Válí se na tenko a peče jen 8 až 10 minut, takže u trouby musí
+    stát dospělý s hodinkami.
+  </p>
+
+  <h2>Jak rozdělit práci, aby to nebyl chaos</h2>
+  <ol>
+    <li><strong>Těsto předem.</strong> Těsto, které musí odpočívat, připrav ráno nebo den předem. S dětmi začínej až u zábavné části.</li>
+    <li><strong>Jedna stanice na dítě.</strong> Každé dítě dostane svůj kus těsta, vykrajovátka a místo na stole. Hádky o vykrajovátko s hvězdou vyřeší jen druhá hvězda.</li>
+    <li><strong>Trouba je dospělého.</strong> Děti kladou cukroví na plech, dospělý ho dává do trouby a vyndává.</li>
+    <li><strong>Krátké bloky.</strong> Malé děti udrží pozornost kratší dobu. Je v pořádku, když ze čtyř plechů dítě vykrojí jeden a pak jde stavět kostky.</li>
+    <li><strong>Úklid jako hra.</strong> Kdo najde nejvíc drobků, vyhrává. Funguje to jen jednou, tak si to schovej na konec.</li>
+  </ol>
+
+  <h2>Bezpečnost v kuchyni</h2>
+  <ul>
+    <li><strong>Horké plechy.</strong> Plech po vytažení z trouby dej mimo dosah dětí. Perníčky nech na plechu 2 minuty a pak je přesuň na mřížku.</li>
+    <li><strong>Syrové těsto se neochutnává.</strong> Americký úřad pro kontrolu nemocí CDC upozorňuje, že syrová mouka i syrová vejce mohou obsahovat bakterie. Ochutnává se až upečené.</li>
+    <li><strong>Alergie.</strong> Vanilkové rohlíčky obsahují ořechy, linecké a perníčky lepek, máslo a vejce. Když peče kamarád dítěte, zeptej se předem. Recepty bez lepku najdeš u <a href="/recepty/bezlepkove-cukrovi/">bezlepkového cukroví</a>.</li>
+    <li><strong>Ruce a vlasy.</strong> Umýt ruce před i po práci s vejci, dlouhé vlasy svázat, rukávy vyhrnout.</li>
+  </ul>
+
+  <h2>Nářadí, které se vyplatí</h2>
+  <p>
+    Nepotřebuješ nic speciálního. Hodí se vykrajovátka s větším okrajem, který nekrojí do prstů, malý váleček, štětec na potírání vajíčkem a zástěra.
+    Pečicí papír místo vymazaného plechu ušetří dětem i tobě drhnutí. Na zdobení stačí obyčejný mikrotenový sáček s ustřiženým rohem.
+  </p>
+  <p>
+    Mladší sourozenci, kteří ještě na pečení nestačí, si vaření rádi hrají. Kuchyňka s hrnečky a plastovými sušenkami vedle skutečné linky jim dá pocit,
+    že jsou u toho taky. Přehled cen najdeš v srovnání <a href="https://hrackarium.cz/hrajeme-si-na/kuchynky/">dětské kuchyňky na Hračkáriu</a>.
+  </p>
+
+  <h2>Plán na jedno odpoledne</h2>
+  <p>Ukázka pro dvě děti ve věku 4 a 8 let, s těstem připraveným dopoledne:</p>
+  <ul>
+    <li><strong>14:00</strong> Starší vykrajuje perníčky, mladší drtí piškoty v sáčku.</li>
+    <li><strong>14:30</strong> První plech perníčků jde do trouby na 6 až 8 minut. Mladší válí kuličky a obaluje je v kokosu.</li>
+    <li><strong>15:15</strong> Kuličky jdou do lednice, perníčky chladnou na mřížce.</li>
+    <li><strong>15:30</strong> Úklid a svačina. Zdobení polevou je program na další den.</li>
+  </ul>
+  <p>
+    Výsledek: dva druhy cukroví, dvě děti, které něco dokázaly, a kuchyň, kterou dáš do pořádku za čtvrt hodiny. Další recepty na svátky najdeš
+    v přehledu <a href="/recepty/prilezitosti/vanocni-cukrovi/">vánočního cukroví</a>.
+  </p>
+</ArticleLayout>

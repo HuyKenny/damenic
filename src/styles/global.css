@@ -1100,6 +1100,27 @@ button {
   color: var(--red-dark);
   font-weight: 600;
 }
+.prose ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+  margin-bottom: 1em;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.2em;
+  font-size: 0.95rem;
+}
+.prose th,
+.prose td {
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.prose th {
+  background: var(--pink);
+}
 
 /* ---------- Option form ---------- */
 .opts fieldset {

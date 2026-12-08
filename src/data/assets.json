@@ -21524,5 +21524,33 @@
     "licenseUrl": "https://www.pexels.com/license/",
     "changes": "zmenšení a ořez při zobrazení",
     "temporary": false
+  },
+  {
+    "id": "article-korejska-kuchyne",
+    "file": "article-korejska-kuchyne.jpg",
+    "kind": "illustration",
+    "alt": "Korejské jídlo na stole: listy salátu, kimchi, nudle a malé misky s přílohami",
+    "source": "pexels",
+    "sourceUrl": "https://www.pexels.com/photo/authentic-korean-cuisine-spread-on-table-37396293/",
+    "downloadUrl": "https://images.pexels.com/photos/37396293/pexels-photo-37396293.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "author": "hngtrieuvi",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "zmenšení a ořez při zobrazení",
+    "temporary": false
+  },
+  {
+    "id": "article-peceni-cukrovi-s-detmi",
+    "file": "article-peceni-cukrovi-s-detmi.jpg",
+    "kind": "illustration",
+    "alt": "Děti ve svetrech vykrajují vánoční cukroví z těsta na pomoučeném stole",
+    "source": "pexels",
+    "sourceUrl": "https://www.pexels.com/photo/kids-cutting-christmas-cookies-10634585/",
+    "downloadUrl": "https://images.pexels.com/photos/10634585/pexels-photo-10634585.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "author": "Nathan J Hilton",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "changes": "zmenšení a ořez při zobrazení",
+    "temporary": false
   }
 ]

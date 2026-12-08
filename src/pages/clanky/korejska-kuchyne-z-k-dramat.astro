@@ -1,0 +1,124 @@
+---
+import ArticleLayout from '@/components/ArticleLayout.astro';
+
+const faq = [
+  {
+    q: 'Kde koupím gochujang a rýžové válečky?',
+    a: 'V asijských obchodech a v dobře zásobených supermarketech v oddělení světové kuchyně, případně v e-shopech s asijskými potravinami. Rýžové válečky tteok bývají v chladicím boxu nebo mrazáku, gochujang v krabičce nebo tubě.',
+  },
+  {
+    q: 'Které korejské jídlo uvařit jako první?',
+    a: 'Tteokbokki nebo kimchi jjigae. Obě jsou podle našich receptů snadná, hotová zhruba za 50 minut včetně čekání a stačí na ně jeden hrnec.',
+  },
+  {
+    q: 'Je korejská kuchyně vždycky pálivá?',
+    a: 'Ne. Pálivost dělá hlavně gochujang a chilli vločky gochugaru. Kimbap, japchae nebo bulgogi pálivé nejsou a u ostatních jídel stačí chilli ubrat.',
+  },
+  {
+    q: 'Musím mít na kimchi jjigae domácí kimchi?',
+    a: 'Nemusíš. Hodí se i kupované kimchi, ideálně starší a kyselejší. Čerstvé kimchi dává guláši mírnější chuť.',
+  },
+];
+---
+
+<ArticleLayout slug="korejska-kuchyne-z-k-dramat" faq={faq}>
+  <p>
+    Korejské seriály mají jídlo skoro v každém díle. Postavy se smiřují nad miskou polévky, utěšují se pálivými válečky a o lásce se tu často mluví u stolu.
+    Dobrá zpráva: většinu těch jídel uvaříš v obyčejné české kuchyni. Chce to tři suroviny z asijského obchodu a večer volna. Seriál si pusť až potom, jinak
+    budeš vařit s plnou pusou.
+  </p>
+
+  <h2>Proč se v K-dramatech pořád jí</h2>
+  <p>
+    Společné jídlo je v korejské kultuře způsob, jak říct „záleží mi na tobě“. Seriály to přenášejí do scén, které se opakují napříč žánry: nudle z hrnce
+    pozdě v noci, rychlá večeře z obchodu s nonstop provozem, stánek s pouličním jídlem cestou z práce. Jídlo tu není rekvizita. Je to zkratka pro
+    domov, únavu, smíření i první rande.
+  </p>
+  <p>
+    Nejslavnější příklad je věta „Nechceš jít dál na ramyun?“ z korejského filmu <em>One Fine Spring Day</em> (2001). V Koreji z ní zlidovělá narážka na pozvání
+    domů a seriály ji dodnes rády parafrázují. Ramyun, tedy instantní nudle, se v dramatech jí přímo z hrnce a pokličku používají postavy jako talířek.
+  </p>
+  <p>
+    Vaření se v posledních letech stalo i samotným tématem. Nový seriál <em>Final Table</em> staví příběh na kuchařské soutěži ve stylu reality show
+    a Ahn Hyo-seop v něm hraje talentovaného kuchaře. Co o premiéře víme a jak seriál vznikal, shrnul magazín o
+    <a href="https://kwave.cz/final-table-spoji-k-drama-s-kulinarskou-soutezi-ve-stylu-reality-show/">K-dramata na KWAVE</a>.
+  </p>
+
+  <h2>Šest jídel z obrazovky, která uvaříš doma</h2>
+  <p>Časy a obtížnost jsou z našich receptů. Celkový čas zahrnuje i čekání, třeba marinování nebo kvašení.</p>
+  <div style="overflow-x:auto">
+    <table>
+      <thead>
+        <tr><th>Jídlo</th><th>Kde ho v seriálech uvidíš</th><th>Celkem</th><th>Obtížnost</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="/recepty/tteokbokki/">Tteokbokki</a></td><td>pouliční stánek, jídlo s kamarády</td><td>50 min</td><td>snadné</td></tr>
+        <tr><td><a href="/recepty/kimchi-jjigae/">Kimchi jjigae</a></td><td>rodinná večeře, mámina kuchyně</td><td>50 min</td><td>snadné</td></tr>
+        <tr><td><a href="/recepty/kimbap/">Kimbap</a></td><td>výlety, pikniky, školní svačina</td><td>1 h 20 min</td><td>střední</td></tr>
+        <tr><td><a href="/recepty/bibimbap/">Bibimbap</a></td><td>rychlý oběd, zbytky z lednice</td><td>1 h 20 min</td><td>střední</td></tr>
+        <tr><td><a href="/recepty/korean-fried-chicken/">Smažené kuře</a></td><td>večer u televize, rozvoz domů</td><td>1 h 35 min</td><td>střední</td></tr>
+        <tr><td><a href="/recepty/kimchi/">Kimchi</a></td><td>na stole vždycky, jako příloha</td><td>40 min práce + 1 den kvašení</td><td>střední</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Tteokbokki: pálivé válečky ze stánku</h3>
+  <p>
+    Rýžové válečky v husté červené omáčce jsou korejské pouliční jídlo číslo jedna. V seriálech se jedí vestoje u stánku, párátkem z papírového kelímku,
+    a obvykle u nich padne nějaké přiznání. Doma je to jedno z nejrychlejších korejských jídel: válečky podusíš ve vývaru s gochujangem, chilli vločkami
+    a trochou cukru a přidáš vejce natvrdo. <a href="/recepty/tteokbokki/">Recept na tteokbokki</a> je pro 3 porce a zvládne ho i začátečník.
+  </p>
+
+  <h3>Kimchi jjigae: guláš, který spraví náladu</h3>
+  <p>
+    Když se v dramatu někdo vrací domů po špatném dni, na stole často bublá hrnec kimchi jjigae. Je to ostrý guláš z kysaného kimchi, vepřového bůčku
+    a tofu. Čím starší a kyselejší kimchi, tím lepší guláš, takže je to ideální způsob, jak spotřebovat sklenici, která už v lednici moc kvasí.
+    <a href="/recepty/kimchi-jjigae/">Kimchi jjigae</a> uvaříš v jednom hrnci.
+  </p>
+
+  <h3>Kimbap: rolka na výlet</h3>
+  <p>
+    Kimbap vypadá jako sushi, ale chutná jinak. Rýže se neochucuje octem, nýbrž sezamovým olejem a solí, a uvnitř je vajíčko, zelenina a třeba tuňák.
+    V seriálech ho balí mámy do krabiček na školní výlet nebo ho postavy jedí na lavičce v parku. <a href="/recepty/kimbap/">Kimbap</a> chce trochu
+    trpělivosti při rolování, první rolka se ti možná rozpadne. Druhá už ne.
+  </p>
+
+  <h3>Bibimbap a smažené kuře</h3>
+  <p>
+    <a href="/recepty/bibimbap/">Bibimbap</a> je miska rýže s marinovaným masem, několika druhy zeleniny, vejcem a gochujangem, kterou před jídlem
+    zamícháš. V dramatech se dělá ve velké míse ze zbytků, když přijde nečekaná návštěva. <a href="/recepty/korean-fried-chicken/">Korejské smažené kuře</a>
+    se smaží dvakrát a pak obalí v lepkavé glazuře. Na obrazovce ho postavy objednávají domů. Tady ho objednáš nanečisto a uvaříš doopravdy.
+  </p>
+
+  <h3>Kimchi: základ všeho</h3>
+  <p>
+    Bez kimchi se korejský stůl neobejde. Tradice podzimního kimjangu, kdy rodiny a sousedé společně zakládají kimchi na zimu, je od roku 2013 zapsaná
+    na seznamu nehmotného kulturního dědictví UNESCO. Doma zvládneš menší dávku: <a href="/recepty/kimchi/">domácí kimchi</a> z pekingského zelí
+    vyjde na litrovou sklenici, chce asi 40 minut práce a nejméně den kvašení.
+  </p>
+
+  <h2>Co koupit do spíže</h2>
+  <p>Na všech šest jídel ti stačí pár základů. Seženeš je v asijských obchodech, ve větších supermarketech a v e-shopech.</p>
+  <ul>
+    <li><strong>Gochujang.</strong> Fermentovaná pálivá pasta z chilli a rýže. Základ omáček pro tteokbokki, bibimbap i kuře.</li>
+    <li><strong>Gochugaru.</strong> Korejské chilli vločky, jemnější a voňavější než běžné chilli. Bez nich se kimchi neobejde.</li>
+    <li><strong>Sezamový olej a sezam.</strong> Pár kapek na konci vaření, ne na smažení.</li>
+    <li><strong>Sójová omáčka.</strong> Kdo vaří asijsky, už ji má.</li>
+    <li><strong>Rýžové válečky tteok a řasa nori.</strong> Na tteokbokki a kimbap. Válečky bývají v chladicím boxu nebo mrazáku.</li>
+  </ul>
+  <p>
+    Gochujang vydrží otevřený v lednici dlouho, takže se ti nákup vrátí. Na další večery se hodí <a href="/recepty/bulgogi/">bulgogi</a>, hovězí
+    v sladké sójové marinádě, nebo <a href="/recepty/japchae/">japchae</a> se skleněnými nudlemi, které pálivé nejsou vůbec. Další jídla z Koreje,
+    Japonska a Thajska najdeš v přehledu <a href="/recepty/kuchyne/asijska/">asijských receptů</a>.
+  </p>
+
+  <h2>Plán na večer se seriálem</h2>
+  <p>Chceš si udělat korejský večer pro dva až tři lidi? Tohle stihneš za zhruba hodinu a půl:</p>
+  <ol>
+    <li><strong>Hodinu a půl předem</strong> uvař rýži na kimbap a nech ji vychladnout.</li>
+    <li><strong>Hodinu předem</strong> připrav náplně a zaroluj kimbap. Nakrájej ho až těsně před jídlem.</li>
+    <li><strong>Půl hodiny předem</strong> dej vařit tteokbokki. Válečky chtějí jen 15 minut v omáčce.</li>
+    <li><strong>Pak</strong> pusť první díl. Druhý díl už nejspíš pustíš taky.</li>
+  </ol>
+  <p>Ramyun z hrnce si nech na noc, kdy seriál skončí v nejhorším možném místě. Na tu chvíli jiný recept nepotřebuješ.</p>
+</ArticleLayout>

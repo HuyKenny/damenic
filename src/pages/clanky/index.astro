@@ -1,0 +1,29 @@
+---
+import Base from '@/layouts/Base.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import { ARTICLES, articlePath } from '@/lib/articles';
+---
+
+<Base
+  title="Články o vaření a jídle"
+  description="Články DámeNic: jídla ze seriálů, pečení s dětmi a další čtení k vaření. Recepty jsou skutečné, rozvoz zůstává nanečisto."
+>
+  <Breadcrumbs items={[{ label: 'Články' }]} />
+  <div class="wrap prose" style="max-width:760px">
+    <div class="pagehead">
+      <h1>Články o vaření a jídle</h1>
+      <p>Delší čtení k receptům. Tady nic nepřijede, ale všechno se dá uvařit.</p>
+    </div>
+    <ul>
+      {
+        [...ARTICLES].sort((x, y) => y.date.localeCompare(x.date)).map((a) => (
+          <li style="margin-bottom:16px">
+            <a href={articlePath(a)}><strong>{a.h1}</strong></a>
+            <br />
+            {a.description}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Base>
